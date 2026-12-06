@@ -1,4 +1,4 @@
-def ft_plot_area():
+def ft_plot_area() -> None:
     length: int = 0
     width: int = 0
     length = int(input("Enter length: "))

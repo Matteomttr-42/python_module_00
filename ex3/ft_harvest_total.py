@@ -1,4 +1,4 @@
-def ft_harvest_total():
+def ft_harvest_total() -> None:
     weight: int = 0
     weight += int(input("Day 1 harvest: "))
     weight += int(input("Day 2 harvest: "))
