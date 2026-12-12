@@ -120,4 +120,4 @@ able to explain every line during the evaluation.
 
 ## Author
 
-[Matteomttr](github.com/Matteomttr) – `mamatter`
+[Matteomttr](https://github.com/Matteomttr) – `mamatter`
