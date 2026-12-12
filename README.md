@@ -115,10 +115,9 @@ mypy ex7/ft_seed_inventory.py
 
 ### Use of AI
 
-AI was used as a learning assistant only, for explanations and examples of
-concepts. All code was written, tested, and reviewed by the author, who is
+AI was used as a readme assistant only. All code was written, tested, and reviewed by the author, who is
 able to explain every line during the evaluation.
 
 ## Author
 
-`Matteo` – `mamatter`
+[Matteomttr](github.com/Matteomttr) – `mamatter`
